@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bgnmimascota.app",
+      "sha256_cert_fingerprints": [
+        "27:3C:5C:77:B6:D0:5F:68:C0:46:65:FE:CE:04:E1:1C:0B:BB:12:2B:BB:F2:EC:E7:41:04:C9:B9:2E:E1:4D:C4",
+        "D5:DD:6C:00:76:17:ED:98:8A:B2:DF:78:17:91:26:89:AF:1E:62:92:D3:92:44:BB:57:2A:54:E5:CB:EF:78:91"
+      ]
+    }
+  }
+]
